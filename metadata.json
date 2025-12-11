@@ -1,0 +1,5 @@
+{
+  "name": "Hospital Agent Simulator",
+  "description": "An interactive simulation of a Hospital System Agent architecture using Google Gemini API to demonstrate intelligent task delegation and multi-agent workflow.",
+  "requestFramePermissions": []
+}
